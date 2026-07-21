@@ -23,31 +23,18 @@
 ## 🔥 MOST IMPORTANT TOPICS (Repeated Multiple Times)
 
 | Topic | Frequency | Marks |
-
 |-------|-----------|-------|
-
 | Laplace Transforms (finding L{f(t)}) | ★★★★★ | 12M |
-
 | Solving ODE using Laplace | ★★★★★ | 12M |
-
 | Reducing Matrix to Normal Form (Rank) | ★★★★★ | 12M |
-
 | Eigenvalues & Eigenvectors | ★★★★ | 12M |
-
 | Cauchy's Integral Formula | ★★★★ | 12M |
-
 | Analytic Functions (C-R Equations) | ★★★★ | 12M |
-
 | Laurent Series | ★★★★ | 12M |
-
 | Residue Theorem | ★★★★ | 12M |
-
 | Partial Differential Equations (Lagrange/Charpit) | ★★★ | 12M |
-
 | Heat/Wave Equation | ★★★ | 12M |
-
 | Convolution Theorem | ★★★ | 12M |
-
 | Bilinear Transformation | ★★★ | 12M |
 
 ---
@@ -76,11 +63,11 @@ We know L{sin bt} = b/(s² + b²)
 
 Therefore:
 
-$$L\{e^{at} \sin bt\} = \frac{b}{(s-a)^2 + b^2}$$
+$$L\lbrace e^{at} \sin bt\rbrace  = \frac{b}{(s-a)^2 + b^2}$$
 
 **Formula 2:** L{tⁿ}
 
-$$L\{t^n\} = \frac{n!}{s^{n+1}} = \frac{\Gamma(n+1)}{s^{n+1}}, \quad \text{where } s > 0, \; n > -1$$
+$$L\lbrace t^n\rbrace  = \frac{n!}{s^{n+1}} = \frac{\Gamma(n+1)}{s^{n+1}}, \quad \text{where } s > 0, \; n > -1$$
 
 For example:
 
@@ -100,7 +87,7 @@ For example:
 
 This is the **Multiplication by tⁿ** property of Laplace Transform:
 
-$$\boxed{L\{t^n f(t)\} = (-1)^n \frac{d^n}{ds^n} F(s) = (-1)^n F^{(n)}(s)}$$
+$$\boxed{L\lbrace t^n f(t)\rbrace  = (-1)^n \frac{d^n}{ds^n} F(s) = (-1)^n F^{(n)}(s)}$$
 
 **Derivation:**
 
@@ -112,7 +99,7 @@ $$\frac{d^n F(s)}{ds^n} = \int_0^\infty \frac{\partial^n}{\partial s^n}\left[e^{
 
 Therefore:
 
-$$(-1)^n \frac{d^n F(s)}{ds^n} = L\{t^n f(t)\}$$
+$$(-1)^n \frac{d^n F(s)}{ds^n} = L\lbrace t^n f(t)\rbrace $$
 
 **Example:** L{t sin at} = (-1)¹ d/ds [a/(s²+a²)] = -a·(-2s)/(s²+a²)² = 2as/(s²+a²)²
 
@@ -134,11 +121,11 @@ $$(-1)^n \frac{d^n F(s)}{ds^n} = L\{t^n f(t)\}$$
 
 **Step 1:** Find L{sin 2t}
 
-$$L\{\sin 2t\} = \frac{2}{s^2 + 4}$$
+$$L\lbrace \sin 2t\rbrace  = \frac{2}{s^2 + 4}$$
 
 **Step 2:** Apply multiplication by t property
 
-$$L\{t \sin 2t\} = -\frac{d}{ds}\left[\frac{2}{s^2 + 4}\right]$$
+$$L\lbrace t \sin 2t\rbrace  = -\frac{d}{ds}\left[\frac{2}{s^2 + 4}\right]$$
 
 **Step 3:** Differentiate
 
@@ -150,7 +137,7 @@ $$= \frac{4s}{(s^2 + 4)^2}$$
 
 **Final Answer:**
 
-$$\boxed{L\{t \sin 2t\} = \frac{4s}{(s^2+4)^2}}$$
+$$\boxed{L\lbrace t \sin 2t\rbrace  = \frac{4s}{(s^2+4)^2}}$$
 
 ---
 
@@ -164,21 +151,21 @@ $$F(t) = e^t [u(t-0) - u(t-1)] = e^t \cdot u(t) - e^t \cdot u(t-1)$$
 
 **Step 2:** Take Laplace Transform
 
-$$L\{F(t)\} = L\{e^t u(t)\} - L\{e^t u(t-1)\}$$
+$$L\lbrace F(t)\rbrace  = L\lbrace e^t u(t)\rbrace  - L\lbrace e^t u(t-1)\rbrace $$
 
 **Step 3:** Compute L{eᵗ u(t)}
 
-$$L\{e^t\} = \frac{1}{s-1}, \quad s > 1$$
+$$L\lbrace e^t\rbrace  = \frac{1}{s-1}, \quad s > 1$$
 
 **Step 4:** Compute L{eᵗ u(t-1)} using Second Shifting Theorem
 
 We need to express eᵗ = e^{(t-1)+1} = e · e^{(t-1)}
 
-$$L\{e^t \cdot u(t-1)\} = L\{e \cdot e^{(t-1)} \cdot u(t-1)\} = e \cdot e^{-s} \cdot L\{e^t\} = \frac{e^{1-s}}{s-1}$$
+$$L\lbrace e^t \cdot u(t-1)\rbrace  = L\lbrace e \cdot e^{(t-1)} \cdot u(t-1)\rbrace  = e \cdot e^{-s} \cdot L\lbrace e^t\rbrace  = \frac{e^{1-s}}{s-1}$$
 
 **Step 5:** Combine
 
-$$\boxed{L\{F(t)\} = \frac{1}{s-1} - \frac{e^{1-s}}{s-1} = \frac{1 - e^{1-s}}{s-1}}$$
+$$\boxed{L\lbrace F(t)\rbrace  = \frac{1}{s-1} - \frac{e^{1-s}}{s-1} = \frac{1 - e^{1-s}}{s-1}}$$
 
 ---
 
@@ -306,7 +293,7 @@ $$\frac{s^2}{(s^2+a^2)(s^2+b^2)} = \frac{s}{s^2+a^2} \cdot \frac{s}{s^2+b^2}$$
 
 **Step 3:** Apply Convolution
 
-$$L^{-1}\left\{\frac{s^2}{(s^2+a^2)(s^2+b^2)}\right\} = \int_0^t \cos(a\tau) \cos(b(t-\tau))\, d\tau$$
+$$L^{-1}\left\lbrace \frac{s^2}{(s^2+a^2)(s^2+b^2)}\right\rbrace  = \int_0^t \cos(a\tau) \cos(b(t-\tau))\, d\tau$$
 
 **Step 4:** Use product-to-sum formula
 
@@ -1590,11 +1577,11 @@ $$\boxed{T(x,t) = \frac{200}{\pi}\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n}\sin\left
 
 **Step 1:** Formula for L{cos at}
 
-$$L\{\cos at\} = \frac{s}{s^2 + a^2}$$
+$$L\lbrace \cos at\rbrace  = \frac{s}{s^2 + a^2}$$
 
 **Step 2:** Apply multiplication by t property: L{t f(t)} = -d/ds F(s)
 
-$$L\{t \cos at\} = -\frac{d}{ds}\left[ \frac{s}{s^2 + a^2} \right]$$
+$$L\lbrace t \cos at\rbrace  = -\frac{d}{ds}\left[ \frac{s}{s^2 + a^2} \right]$$
 
 **Step 3:** Differentiate using Quotient Rule
 
@@ -1602,7 +1589,7 @@ $$= -\left[ \frac{1 \cdot (s^2 + a^2) - s \cdot (2s)}{(s^2 + a^2)^2} \right]$$
 
 $$= -\left[ \frac{s^2 + a^2 - 2s^2}{(s^2 + a^2)^2} \right] = -\left[ \frac{a^2 - s^2}{(s^2 + a^2)^2} \right]$$
 
-$$\boxed{L\{t \cos at\} = \frac{s^2 - a^2}{(s^2 + a^2)^2}}$$
+$$\boxed{L\lbrace t \cos at\rbrace  = \frac{s^2 - a^2}{(s^2 + a^2)^2}}$$
 
 ---
 
@@ -1887,53 +1874,33 @@ Based on frequency analysis across all papers:
 ## ⭐⭐⭐⭐⭐ 5-Star Priority (100% likely to appear)
 
 | # | Topic | Type | Marks |
-
 |---|-------|------|-------|
-
 | 1 | Reduce matrix to Normal Form + find rank | Long | 12M |
-
 | 2 | Investigate λ, μ for system of equations (no/unique/infinite solutions) | Long | 12M |
-
 | 3 | Laplace Transform of t sin 2t and piecewise function | Long | 12M |
-
 | 4 | Solve ODE using Laplace (y''+2y'+y=cost) | Long | 12M |
-
 | 5 | Cauchy's Integral Formula evaluation | Long | 12M |
-
 | 6 | Eigenvalues and Eigenvectors of 3×3 matrix | Long | 12M |
 
 ## ⭐⭐⭐⭐ 4-Star Priority (Very likely)
 
 | # | Topic |
-
 |---|-------|
-
 | 7 | Analytic function with constant modulus → f is constant |
-
 | 8 | Find analytic function given real/imaginary part |
-
 | 9 | Bilinear transformation mapping 3 points |
-
 | 10 | Contour integral (cos2θ type) using residue theorem |
-
 | 11 | Laurent Series in different annular regions |
-
 | 12 | Cayley-Hamilton theorem verification |
 
 ## ⭐⭐⭐ 3-Star Priority (Likely)
 
 | # | Topic |
-
 |---|-------|
-
 | 13 | Lagrange's PDE method |
-
 | 14 | Charpit's method |
-
 | 15 | Heat equation (separation of variables) |
-
 | 16 | Wave equation (vibrating string) |
-
 | 17 | Convolution theorem |
 
 ---
@@ -1947,71 +1914,42 @@ Based on frequency analysis across all papers:
 ## Laplace Transform Table
 
 | f(t) | L{f(t)} = F(s) |
-
 |------|----------------|
-
 | 1 | 1/s |
-
 | t | 1/s² |
-
 | tⁿ | n!/s^{n+1} |
-
 | eᵃᵗ | 1/(s-a) |
-
 | sin at | a/(s²+a²) |
-
 | cos at | s/(s²+a²) |
-
 | sinh at | a/(s²-a²) |
-
 | cosh at | s/(s²-a²) |
-
 | eᵃᵗ f(t) | F(s-a) — First Shifting |
-
 | f(t-a)u(t-a) | e^{-as}F(s) — Second Shifting |
-
 | t f(t) | -F'(s) |
-
 | tⁿ f(t) | (-1)ⁿ Fⁿ(s) |
-
 | f(t)/t | ∫_s^∞ F(u)du |
-
 | f'(t) | sF(s)-f(0) |
-
 | f''(t) | s²F(s)-sf(0)-f'(0) |
-
 | f*g (convolution) | F(s)·G(s) |
 
 ## Key Matrix Formulas
 
 | Formula | Expression |
-
 |---------|------------|
-
 | Characteristic equation | det(A - λI) = 0 |
-
 | Cayley-Hamilton | A satisfies its own characteristic eq. |
-
 | Rank | Max linearly independent rows/cols |
-
 | Normal Form of rank r | [Iᵣ 0; 0 0] |
 
 ## Complex Analysis Key Formulas
 
 | Formula | Expression |
-
 |---------|------------|
-
 | Cauchy's Theorem | ∮_C f(z)dz = 0 (f analytic inside C) |
-
 | Cauchy's Integral Formula | ∮ f(z)/(z-z₀)ⁿ⁺¹ dz = 2πi/n! · f⁽ⁿ⁾(z₀) |
-
 | Residue Theorem | ∮ f(z)dz = 2πi × (sum of residues) |
-
 | Simple pole residue | lim(z→z₀)(z-z₀)f(z) |
-
 | Order m pole residue | 1/(m-1)! · d^{m-1}/dz^{m-1}[(z-z₀)ᵐf(z)] at z₀ |
-
 | Real integral (∫_{-∞}^∞) | 2πi × (sum of residues in upper half-plane) |
 
 ---
