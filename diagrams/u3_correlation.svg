@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="195" viewBox="0 0 900 195">
+<rect width="900" height="195" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Autocorrelation Rₓₓ(τ) and Cross-Correlation Rₓᵧ(τ) for Delay Estimation</text>
+<text x="220" y="55" class="subtitle" text-anchor="middle">(a) Autocorrelation Rₓₓ(τ): Even &amp; Max at τ = 0</text>
+<line x1="40" y1="150" x2="400" y2="150" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="175" x2="220" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="395" y="165" class="math" text-anchor="end">τ</text>
+<text x="228" y="78" class="math">Rₓₓ(τ)</text>
+<text x="210" y="163" class="small">0</text>
+<polyline points="60,150 130,150 220,85 310,150 380,150" class="sig1"/>
+<text x="228" y="85" class="small">Rₓₓ(0) = Eₓ</text><text x="130" y="164" class="small" text-anchor="middle">-T</text><text x="310" y="164" class="small" text-anchor="middle">+T</text>
+<text x="670" y="55" class="subtitle" text-anchor="middle">(b) Cross-Correlation Rₓᵧ(τ): Peak at Delay τ = t₀</text>
+<line x1="480" y1="150" x2="860" y2="150" class="axis" marker-end="url(#arrow)"/>
+<line x1="580" y1="175" x2="580" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="165" class="math" text-anchor="end">τ</text>
+<text x="588" y="78" class="math">Rₓᵧ(τ)</text>
+<text x="570" y="163" class="small">0</text>
+<polyline points="500,150 610,150 690,85 770,150 840,150" class="sig2"/>
+<line x1="690" y1="85" x2="690" y2="150" class="grid"/>
+<text x="690" y="164" class="small" text-anchor="middle">τ = t₀ (Delay)</text>
+<text x="698" y="85" class="small">Peak Similarity</text>
+</svg>

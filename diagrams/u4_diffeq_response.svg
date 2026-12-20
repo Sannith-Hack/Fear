@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="245" viewBox="0 0 900 245">
+<rect width="900" height="245" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Differential Equation Solution Workflow &amp; Pole Locations vs Impulse Response</text>
+<rect x="27" y="48" width="136" height="44" class="box"/>
+<text x="95" y="66" class="small" font-weight="bold" text-anchor="middle">1. Diff. Eq.</text>
+<text x="95" y="82" class="small" text-anchor="middle">&amp; ICs y(0),y'(0)</text>
+<rect x="197" y="48" width="136" height="44" class="box"/>
+<text x="265" y="66" class="small" font-weight="bold" text-anchor="middle">2. Unilateral LT</text>
+<text x="265" y="82" class="small" text-anchor="middle">L{y''}, L{y'}</text>
+<rect x="377" y="48" width="136" height="44" class="box"/>
+<text x="445" y="66" class="small" font-weight="bold" text-anchor="middle">3. Solve Y(s) =</text>
+<text x="445" y="82" class="small" text-anchor="middle">Y_ZIR(s)+Y_ZSR(s)</text>
+<rect x="562" y="48" width="136" height="44" class="box"/>
+<text x="630" y="66" class="small" font-weight="bold" text-anchor="middle">4. Partial</text>
+<text x="630" y="82" class="small" text-anchor="middle">Fractions</text>
+<rect x="737" y="48" width="136" height="44" class="box"/>
+<text x="805" y="66" class="small" font-weight="bold" text-anchor="middle">5. Inverse LT</text>
+<text x="805" y="82" class="small" text-anchor="middle">y(t) for t ≥ 0</text>
+<line x1="163" y1="70" x2="197" y2="70" class="axis" marker-end="url(#arrow)"/>
+<line x1="333" y1="70" x2="377" y2="70" class="axis" marker-end="url(#arrow)"/>
+<line x1="513" y1="70" x2="562" y2="70" class="axis" marker-end="url(#arrow)"/>
+<line x1="698" y1="70" x2="737" y2="70" class="axis" marker-end="url(#arrow)"/>
+<text x="150" y="125" class="subtitle" text-anchor="middle">(a) LHP Real Pole (σ &lt; 0): Decays</text>
+<line x1="40" y1="210" x2="260" y2="210" class="axis" marker-end="url(#arrow)"/>
+<line x1="80" y1="225" x2="80" y2="138" class="axis" marker-end="url(#arrow)"/>
+<text x="255" y="225" class="math" text-anchor="end">t</text>
+<text x="88" y="148" class="math">h(t)</text>
+<text x="70" y="223" class="small">0</text>
+<polyline points="80.0,155.0 82.5,157.7 85.0,160.2 87.5,162.7 90.0,165.0 92.5,167.2 95.0,169.3 97.5,171.2 100.0,173.1 102.5,174.9 105.0,176.6 107.5,178.3 110.0,179.8 112.5,181.3 115.0,182.7 117.5,184.0 120.0,185.3 122.5,186.5 125.0,187.6 127.5,188.7 130.0,189.8 132.5,190.8 135.0,191.7 137.5,192.6 140.0,193.4 142.5,194.2 145.0,195.0 147.5,195.7 150.0,196.4 152.5,197.1 155.0,197.7 157.5,198.3 160.0,198.9 162.5,199.4 165.0,200.0 167.5,200.4 170.0,200.9 172.5,201.4 175.0,201.8 177.5,202.2 180.0,202.6 182.5,202.9 185.0,203.3 187.5,203.6 190.0,203.9 192.5,204.2 195.0,204.5 197.5,204.8 200.0,205.0 202.5,205.3 205.0,205.5 207.5,205.7 210.0,205.9 212.5,206.1 215.0,206.3 217.5,206.5 220.0,206.7 222.5,206.8 225.0,207.0 227.5,207.1" class="sig3"/>
+<text x="450" y="125" class="subtitle" text-anchor="middle">(b) LHP Complex Poles: Damped Osc.</text>
+<line x1="340" y1="182" x2="560" y2="182" class="axis" marker-end="url(#arrow)"/>
+<line x1="380" y1="225" x2="380" y2="138" class="axis" marker-end="url(#arrow)"/>
+<text x="555" y="197" class="math" text-anchor="end">t</text>
+<text x="388" y="148" class="math">h(t)</text>
+<text x="370" y="195" class="small">0</text>
+<polyline points="380.0,182.0 382.4,175.2 384.8,169.0 387.2,163.7 389.6,159.3 392.0,156.0 394.4,153.9 396.8,153.0 399.2,153.4 401.6,154.8 404.0,157.2 406.4,160.5 408.8,164.5 411.2,169.0 413.6,173.7 416.0,178.6 418.4,183.4 420.8,187.8 423.2,191.9 425.6,195.3 428.0,198.1 430.4,200.0 432.8,201.2 435.2,201.6 437.6,201.1 440.0,200.0 442.4,198.1 444.8,195.8 447.2,193.0 449.6,189.9 452.0,186.6 454.4,183.3 456.8,180.2 459.2,177.2 461.6,174.6 464.0,172.4 466.4,170.7 468.8,169.5 471.2,168.9 473.6,168.8 476.0,169.3 478.4,170.2 480.8,171.5 483.2,173.2 485.6,175.2 488.0,177.3 490.4,179.5 492.8,181.7 495.2,183.8 497.6,185.8 500.0,187.5 502.4,188.8 504.8,189.9 507.2,190.6 509.6,190.9 512.0,190.8 514.4,190.5 516.8,189.7 519.2,188.8 521.6,187.6 524.0,186.2 526.4,184.7 528.8,183.2 531.2,181.8 533.6,180.4" class="sig1"/>
+<text x="750" y="125" class="subtitle" text-anchor="middle">(c) RHP Pole (σ &gt; 0): Unstable Growth</text>
+<line x1="640" y1="210" x2="860" y2="210" class="axis" marker-end="url(#arrow)"/>
+<line x1="680" y1="225" x2="680" y2="138" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="225" class="math" text-anchor="end">t</text>
+<text x="688" y="148" class="math">h(t)</text>
+<text x="670" y="223" class="small">0</text>
+<polyline points="680.0,201.8 683.8,201.3 687.5,200.8 691.2,200.3 695.0,199.7 698.8,199.1 702.5,198.5 706.2,197.9 710.0,197.2 713.8,196.5 717.5,195.7 721.2,194.9 725.0,194.0 728.8,193.1 732.5,192.2 736.2,191.2 740.0,190.1 743.8,189.0 747.5,187.8 751.2,186.5 755.0,185.2 758.8,183.8 762.5,182.3 766.2,180.8 770.0,179.1 773.8,177.4 777.5,175.5 781.2,173.6 785.0,171.5 788.8,169.3 792.5,167.0 796.2,164.6 800.0,162.0 803.8,159.3 807.5,156.5" class="sig2"/>
+</svg>

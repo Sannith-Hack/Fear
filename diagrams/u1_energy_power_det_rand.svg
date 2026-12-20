@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+<rect width="900" height="365" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Energy vs Power Signals and Deterministic vs Random Signals</text>
+<text x="220" y="55" class="subtitle" text-anchor="middle">(a) Energy Signal: x[n] = (-0.5)ⁿ u[n] (2025 Q2d-ii)</text>
+<line x1="40" y1="125" x2="400" y2="125" class="axis" marker-end="url(#arrow)"/>
+<line x1="110" y1="175" x2="110" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="395" y="140" class="math" text-anchor="end">n</text>
+<text x="118" y="78" class="math">x[n]</text>
+<text x="100" y="138" class="small">0</text>
+<line x1="110.0" y1="125.0" x2="110.0" y2="83.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="110.0" cy="83.0" r="3.2" fill="#1d4ed8"/>
+<text x="110" y="140" class="small" text-anchor="middle">0</text>
+<line x1="150.0" y1="125.0" x2="150.0" y2="146.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="150.0" cy="146.0" r="3.2" fill="#1d4ed8"/>
+<text x="150" y="140" class="small" text-anchor="middle">1</text>
+<line x1="190.0" y1="125.0" x2="190.0" y2="114.5" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="190.0" cy="114.5" r="3.2" fill="#1d4ed8"/>
+<text x="190" y="140" class="small" text-anchor="middle">2</text>
+<line x1="230.0" y1="125.0" x2="230.0" y2="130.2" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="230.0" cy="130.2" r="3.2" fill="#1d4ed8"/>
+<text x="230" y="140" class="small" text-anchor="middle">3</text>
+<line x1="270.0" y1="125.0" x2="270.0" y2="122.4" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="270.0" cy="122.4" r="3.2" fill="#1d4ed8"/>
+<text x="270" y="140" class="small" text-anchor="middle">4</text>
+<line x1="310.0" y1="125.0" x2="310.0" y2="126.3" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="310.0" cy="126.3" r="3.2" fill="#1d4ed8"/>
+<text x="310" y="140" class="small" text-anchor="middle">5</text>
+<line x1="350.0" y1="125.0" x2="350.0" y2="124.3" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="350.0" cy="124.3" r="3.2" fill="#1d4ed8"/>
+<text x="350" y="140" class="small" text-anchor="middle">6</text>
+<text x="220" y="188" class="small" text-anchor="middle">Decays to 0 → E = 4/3 &lt; ∞, P = 0</text>
+<text x="670" y="55" class="subtitle" text-anchor="middle">(b) Power Signal: |x[n]| = |2eʲ³ⁿ| = 2 (2025 Q2d-i)</text>
+<line x1="480" y1="155" x2="860" y2="155" class="axis" marker-end="url(#arrow)"/>
+<line x1="670" y1="175" x2="670" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="170" class="math" text-anchor="end">n</text>
+<text x="678" y="78" class="math">|x[n]|</text>
+<text x="660" y="168" class="small">0</text>
+<line x1="526.0" y1="155.0" x2="526.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="526.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="526" y="168" class="small" text-anchor="middle">-4</text>
+<line x1="562.0" y1="155.0" x2="562.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="562.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="562" y="168" class="small" text-anchor="middle">-3</text>
+<line x1="598.0" y1="155.0" x2="598.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="598.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="598" y="168" class="small" text-anchor="middle">-2</text>
+<line x1="634.0" y1="155.0" x2="634.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="634.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="634" y="168" class="small" text-anchor="middle">-1</text>
+<line x1="670.0" y1="155.0" x2="670.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="670.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="670" y="168" class="small" text-anchor="middle">0</text>
+<line x1="706.0" y1="155.0" x2="706.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="706.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="706" y="168" class="small" text-anchor="middle">1</text>
+<line x1="742.0" y1="155.0" x2="742.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="742.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="742" y="168" class="small" text-anchor="middle">2</text>
+<line x1="778.0" y1="155.0" x2="778.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="778.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="778" y="168" class="small" text-anchor="middle">3</text>
+<line x1="814.0" y1="155.0" x2="814.0" y2="105.0" stroke="#0f766e" stroke-width="1.8"/><circle cx="814.0" cy="105.0" r="3.2" fill="#0f766e"/>
+<text x="814" y="168" class="small" text-anchor="middle">4</text>
+<text x="670" y="188" class="small" text-anchor="middle">Constant amplitude 2 → P = 4 &lt; ∞, E = ∞</text>
+<text x="220" y="218" class="subtitle" text-anchor="middle">(c) Deterministic Signal: x(t) = A sin(ω₀t)</text>
+<line x1="40" y1="288" x2="400" y2="288" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="340" x2="220" y2="230" class="axis" marker-end="url(#arrow)"/>
+<text x="395" y="303" class="math" text-anchor="end">t</text>
+<text x="228" y="240" class="math">x(t)</text>
+<text x="210" y="301" class="small">0</text>
+<polyline points="144.0,251.6 145.9,250.5 147.8,250.0 149.7,250.1 151.6,250.9 153.5,252.1 155.4,254.0 157.3,256.4 159.2,259.2 161.1,262.6 163.0,266.3 164.9,270.3 166.8,274.7 168.7,279.2 170.6,283.9 172.5,288.6 174.4,293.4 176.3,298.0 178.2,302.5 180.1,306.8 182.0,310.7 183.9,314.4 185.8,317.6 187.7,320.3 189.6,322.6 191.5,324.3 193.4,325.4 195.3,325.9 197.2,325.9 199.1,325.3 201.0,324.1 202.9,322.3 204.8,320.0 206.7,317.2 208.6,313.9 210.5,310.2 212.4,306.2 214.3,301.9 216.2,297.4 218.1,292.7 220.0,288.0 221.9,283.3 223.8,278.6 225.7,274.1 227.6,269.8 229.5,265.8 231.4,262.1 233.3,258.8 235.2,256.0 237.1,253.7 239.0,251.9 240.9,250.7 242.8,250.1 244.7,250.1 246.6,250.6 248.5,251.7 250.4,253.4 252.3,255.7 254.2,258.4 256.1,261.6 258.0,265.3 259.9,269.2 261.8,273.5 263.7,278.0 265.6,282.6 267.5,287.4 269.4,292.1 271.3,296.8 273.2,301.3 275.1,305.7 277.0,309.7 278.9,313.4 280.8,316.8 282.7,319.6 284.6,322.0 286.5,323.9 288.4,325.1 290.3,325.9 292.2,326.0 294.1,325.5 296.0,324.4" class="sig3"/>
+<text x="220" y="352" class="small" text-anchor="middle">Exact value known for every t via equation</text>
+<text x="670" y="218" class="subtitle" text-anchor="middle">(d) Random (Stochastic) Signal: n(t)</text>
+<line x1="480" y1="288" x2="860" y2="288" class="axis" marker-end="url(#arrow)"/>
+<line x1="520" y1="340" x2="520" y2="230" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="303" class="math" text-anchor="end">t</text>
+<text x="528" y="240" class="math">n(t)</text>
+<text x="510" y="301" class="small">0</text>
+<polyline points="520.0,280.4 536.0,314.6 552.0,253.8 568.0,299.4 584.0,269.0 600.0,257.6 616.0,322.2 632.0,291.8 648.0,265.2 664.0,307.0 680.0,276.6 696.0,261.4 712.0,318.4 728.0,272.8 744.0,295.6 760.0,253.8 776.0,310.8 792.0,284.2 808.0,303.2 824.0,269.0" class="sig4"/>
+<text x="670" y="352" class="small" text-anchor="middle">Described statistically (mean, variance, PSD)</text>
+</svg>

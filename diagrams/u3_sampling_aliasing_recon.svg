@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+<rect width="900" height="380" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">UNIT III: Sampling Theorem, Critical Sampling, Aliasing &amp; Ideal LPF Reconstruction</text>
+<text x="220" y="55" class="subtitle" text-anchor="middle">(a) Original Band-Limited Spectrum X(jω)</text>
+<line x1="50" y1="132" x2="390" y2="132" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="150" x2="220" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="385" y="147" class="math" text-anchor="end">ω</text>
+<text x="228" y="78" class="math">|X(jω)|</text>
+<text x="210" y="145" class="small">0</text>
+<polygon points="178,132 220,84 262,132" fill="rgba(29,78,216,0.12)" stroke="none"/><polyline points="178,132 220,84 262,132" class="sig1"/>
+<text x="178" y="145" class="small" text-anchor="middle">-ωₘ</text><text x="262" y="145" class="small" text-anchor="middle">+ωₘ</text>
+<text x="670" y="55" class="subtitle" text-anchor="middle">(b) Over-Sampling (ωₛ &gt; 2ωₘ): No Aliasing + Ideal LPF</text>
+<line x1="480" y1="132" x2="860" y2="132" class="axis" marker-end="url(#arrow)"/>
+<line x1="670" y1="150" x2="670" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="147" class="math" text-anchor="end">ω</text>
+<text x="678" y="78" class="math">|Xδ(jω)|</text>
+<text x="660" y="145" class="small">0</text>
+<polygon points="510,132 550,88 590,132" fill="rgba(15,118,110,0.12)" stroke="none"/><polyline points="510,132 550,88 590,132" class="sig3"/>
+<polygon points="630,132 670,88 710,132" fill="rgba(15,118,110,0.12)" stroke="none"/><polyline points="630,132 670,88 710,132" class="sig3"/>
+<polygon points="750,132 790,88 830,132" fill="rgba(15,118,110,0.12)" stroke="none"/><polyline points="750,132 790,88 830,132" class="sig3"/>
+<rect x="615" y="84" width="110" height="48" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="728" y="80" class="small" fill="#b45309" text-anchor="start">Ideal LPF (ωc)</text>
+<text x="550" y="145" class="small" text-anchor="middle">-ωₛ</text><text x="790" y="145" class="small" text-anchor="middle">+ωₛ</text>
+<text x="220" y="185" class="subtitle" text-anchor="middle">(c) Critical Sampling (ωₛ = 2ωₘ: Nyquist Rate)</text>
+<line x1="50" y1="262" x2="390" y2="262" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="280" x2="220" y2="198" class="axis" marker-end="url(#arrow)"/>
+<text x="385" y="277" class="math" text-anchor="end">ω</text>
+<text x="228" y="208" class="math">|Xδ(jω)|</text>
+<text x="210" y="275" class="small">0</text>
+<polygon points="94,262 136,218 178,262" fill="rgba(29,78,216,0.12)" stroke="none"/><polyline points="94,262 136,218 178,262" class="sig1"/>
+<polygon points="178,262 220,218 262,262" fill="rgba(29,78,216,0.12)" stroke="none"/><polyline points="178,262 220,218 262,262" class="sig1"/>
+<polygon points="262,262 304,218 346,262" fill="rgba(29,78,216,0.12)" stroke="none"/><polyline points="262,262 304,218 346,262" class="sig1"/>
+<text x="136" y="275" class="small" text-anchor="middle">-ωₛ</text><text x="304" y="275" class="small" text-anchor="middle">+ωₛ</text>
+<text x="670" y="185" class="subtitle" text-anchor="middle">(d) Under-Sampling (ωₛ &lt; 2ωₘ): Spectral Overlap (Aliasing!)</text>
+<line x1="480" y1="262" x2="860" y2="262" class="axis" marker-end="url(#arrow)"/>
+<line x1="670" y1="280" x2="670" y2="198" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="277" class="math" text-anchor="end">ω</text>
+<text x="678" y="208" class="math">|Xδ(jω)|</text>
+<text x="660" y="275" class="small">0</text>
+<polygon points="552,262 600,218 648,262" fill="rgba(220,38,38,0.14)" stroke="none"/><polyline points="552,262 600,218 648,262" class="sig2"/>
+<polygon points="622,262 670,218 718,262" fill="rgba(220,38,38,0.14)" stroke="none"/><polyline points="622,262 670,218 718,262" class="sig2"/>
+<polygon points="692,262 740,218 788,262" fill="rgba(220,38,38,0.14)" stroke="none"/><polyline points="692,262 740,218 788,262" class="sig2"/>
+<text x="635" y="248" class="small" fill="#dc2626" font-weight="bold" text-anchor="middle">Overlap</text>
+<text x="705" y="248" class="small" fill="#dc2626" font-weight="bold" text-anchor="middle">Overlap</text>
+<text x="450" y="308" class="subtitle" text-anchor="middle">(e) Anti-Aliasing &amp; Signal Reconstruction Chain</text>
+<rect x="45" y="320" width="130" height="40" class="box"/>
+<text x="110" y="337" class="small" font-weight="bold" text-anchor="middle">x(t)</text>
+<text x="110" y="352" class="small" text-anchor="middle">Analog</text>
+<rect x="205" y="320" width="130" height="40" class="box"/>
+<text x="270" y="337" class="small" font-weight="bold" text-anchor="middle">Anti-Aliasing</text>
+<text x="270" y="352" class="small" text-anchor="middle">LPF (ωc=ωₘ)</text>
+<rect x="385" y="320" width="130" height="40" class="box"/>
+<text x="450" y="337" class="small" font-weight="bold" text-anchor="middle">Sampler</text>
+<text x="450" y="352" class="small" text-anchor="middle">× ∑δ(t-nTs)</text>
+<rect x="565" y="320" width="130" height="40" class="box"/>
+<text x="630" y="337" class="small" font-weight="bold" text-anchor="middle">Ideal LPF</text>
+<text x="630" y="352" class="small" text-anchor="middle">Sinc Interp.</text>
+<rect x="735" y="320" width="130" height="40" class="box"/>
+<text x="800" y="337" class="small" font-weight="bold" text-anchor="middle">xᵣ(t)</text>
+<text x="800" y="352" class="small" text-anchor="middle">Recovered</text>
+<line x1="175" y1="340" x2="205" y2="340" class="axis" marker-end="url(#arrow)"/>
+<line x1="335" y1="340" x2="385" y2="340" class="axis" marker-end="url(#arrow)"/>
+<line x1="515" y1="340" x2="565" y2="340" class="axis" marker-end="url(#arrow)"/>
+<line x1="695" y1="340" x2="735" y2="340" class="axis" marker-end="url(#arrow)"/>
+</svg>

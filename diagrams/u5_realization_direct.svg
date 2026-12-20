@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="900" height="300" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Direct Form I &amp; Direct Form II Realizations: y[n]-5y[n-1]+6y[n-2] = x[n]+2x[n-1]+50x[n-2] (2025 &amp; 2026 Q6d)</text>
+<text x="220" y="55" class="subtitle" text-anchor="middle">(a) Direct Form I (4 Delay Elements)</text>
+<text x="35" y="95" class="math">x[n]</text>
+<line x1="65" y1="90" x2="180" y2="90" class="axis" marker-end="url(#arrow)"/>
+<circle cx="192" cy="90" r="11" fill="#f8fafc" stroke="#1e3a8a" stroke-width="1.5"/><text x="192" y="94" class="label" font-weight="bold" text-anchor="middle">+</text>
+<line x1="203" y1="90" x2="250" y2="90" class="axis" marker-end="url(#arrow)"/>
+<circle cx="262" cy="90" r="11" fill="#f8fafc" stroke="#1e3a8a" stroke-width="1.5"/><text x="262" y="94" class="label" font-weight="bold" text-anchor="middle">+</text>
+<line x1="273" y1="90" x2="395" y2="90" class="axis" marker-end="url(#arrow)"/>
+<text x="400" y="95" class="math">y[n]</text>
+<line x1="100" y1="90" x2="100" y2="145" class="axis" marker-end="url(#arrow)"/>
+<rect x="82" y="146" width="36" height="28" class="box-teal"/><text x="100" y="164" class="label" font-weight="bold" text-anchor="middle">z⁻¹</text>
+<line x1="100" y1="174" x2="100" y2="215" class="axis" marker-end="url(#arrow)"/>
+<rect x="82" y="216" width="36" height="28" class="box-teal"/><text x="100" y="234" class="label" font-weight="bold" text-anchor="middle">z⁻¹</text>
+<line x1="100" y1="188" x2="192" y2="188" class="axis"/><line x1="192" y1="188" x2="192" y2="103" class="axis" marker-end="url(#arrow)"/>
+<text x="148" y="182" class="small" font-weight="bold">× 2</text>
+<line x1="100" y1="244" x2="100" y2="265" class="axis"/><line x1="100" y1="265" x2="192" y2="265" class="axis"/><line x1="192" y1="265" x2="192" y2="188" class="axis"/>
+<text x="148" y="259" class="small" font-weight="bold">× 50</text>
+<line x1="350" y1="90" x2="350" y2="145" class="axis" marker-end="url(#arrow)"/>
+<rect x="332" y="146" width="36" height="28" class="box-teal"/><text x="350" y="164" class="label" font-weight="bold" text-anchor="middle">z⁻¹</text>
+<line x1="350" y1="174" x2="350" y2="215" class="axis" marker-end="url(#arrow)"/>
+<rect x="332" y="216" width="36" height="28" class="box-teal"/><text x="350" y="234" class="label" font-weight="bold" text-anchor="middle">z⁻¹</text>
+<line x1="350" y1="188" x2="262" y2="188" class="axis"/><line x1="262" y1="188" x2="262" y2="103" class="axis" marker-end="url(#arrow)"/>
+<text x="305" y="182" class="small" font-weight="bold" fill="#dc2626">× (+5)</text>
+<line x1="350" y1="244" x2="350" y2="265" class="axis"/><line x1="350" y1="265" x2="262" y2="265" class="axis"/><line x1="262" y1="265" x2="262" y2="188" class="axis"/>
+<text x="305" y="259" class="small" font-weight="bold" fill="#dc2626">× (-6)</text>
+<line x1="450" y1="50" x2="450" y2="295" class="grid"/>
+<text x="680" y="55" class="subtitle" text-anchor="middle">(b) Direct Form II — Canonical (2 Delays) [Exam Asked]</text>
+<text x="480" y="95" class="math">x[n]</text>
+<line x1="510" y1="90" x2="585" y2="90" class="axis" marker-end="url(#arrow)"/>
+<circle cx="598" cy="90" r="11" fill="#f8fafc" stroke="#1e3a8a" stroke-width="1.5"/><text x="598" y="94" class="label" font-weight="bold" text-anchor="middle">+</text>
+<line x1="609" y1="90" x2="740" y2="90" class="axis" marker-end="url(#arrow)"/>
+<text x="675" y="82" class="small" fill="#0f766e">w[n]</text>
+<circle cx="753" cy="90" r="11" fill="#f8fafc" stroke="#1e3a8a" stroke-width="1.5"/><text x="753" y="94" class="label" font-weight="bold" text-anchor="middle">+</text>
+<line x1="764" y1="90" x2="845" y2="90" class="axis" marker-end="url(#arrow)"/>
+<text x="850" y="95" class="math">y[n]</text>
+<line x1="675" y1="90" x2="675" y2="145" class="axis" marker-end="url(#arrow)"/>
+<rect x="657" y="146" width="36" height="28" class="box-teal"/><text x="675" y="164" class="label" font-weight="bold" text-anchor="middle">z⁻¹</text>
+<line x1="675" y1="174" x2="675" y2="215" class="axis" marker-end="url(#arrow)"/>
+<rect x="657" y="216" width="36" height="28" class="box-teal"/><text x="675" y="234" class="label" font-weight="bold" text-anchor="middle">z⁻¹</text>
+<text x="646" y="164" class="small" text-anchor="end">w[n-1]</text><text x="646" y="234" class="small" text-anchor="end">w[n-2]</text>
+<line x1="675" y1="188" x2="598" y2="188" class="axis"/><line x1="598" y1="188" x2="598" y2="103" class="axis" marker-end="url(#arrow)"/>
+<text x="635" y="182" class="small" font-weight="bold" fill="#dc2626">+5</text>
+<line x1="675" y1="244" x2="675" y2="265" class="axis"/><line x1="675" y1="265" x2="598" y2="265" class="axis"/><line x1="598" y1="265" x2="598" y2="188" class="axis"/>
+<text x="635" y="259" class="small" font-weight="bold" fill="#dc2626">-6</text>
+<line x1="675" y1="188" x2="753" y2="188" class="axis"/><line x1="753" y1="188" x2="753" y2="103" class="axis" marker-end="url(#arrow)"/>
+<text x="716" y="182" class="small" font-weight="bold" fill="#1d4ed8">× 2</text>
+<line x1="675" y1="265" x2="753" y2="265" class="axis"/><line x1="753" y1="265" x2="753" y2="188" class="axis"/>
+<text x="716" y="259" class="small" font-weight="bold" fill="#1d4ed8">× 50</text>
+</svg>

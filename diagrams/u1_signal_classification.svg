@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="315" viewBox="0 0 900 315">
+<rect width="900" height="315" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="28" class="title" text-anchor="middle">UNIT I: Complete Signal Classification Taxonomy</text>
+<rect x="350" y="45" width="200" height="34" class="box"/><text x="450" y="67" class="subtitle" text-anchor="middle">SIGNALS x(t) or x[n]</text>
+<line x1="450" y1="79" x2="75" y2="115" class="axis"/>
+<rect x="7" y="115" width="136" height="30" class="box-teal"/><text x="75" y="135" class="label" font-weight="bold" text-anchor="middle">Time Domain</text>
+<line x1="75" y1="145" x2="75" y2="170" class="axis"/>
+<rect x="7" y="170" width="136" height="38" class="box-amber"/><text x="75" y="193" class="small" text-anchor="middle">Continuous-Time x(t)</text>
+<line x1="75" y1="208" x2="75" y2="225" class="axis"/>
+<rect x="7" y="225" width="136" height="38" class="box-amber"/><text x="75" y="248" class="small" text-anchor="middle">Discrete-Time x[n]</text>
+<line x1="450" y1="79" x2="225" y2="115" class="axis"/>
+<rect x="157" y="115" width="136" height="30" class="box-teal"/><text x="225" y="135" class="label" font-weight="bold" text-anchor="middle">Amplitude</text>
+<line x1="225" y1="145" x2="225" y2="170" class="axis"/>
+<rect x="157" y="170" width="136" height="38" class="box-amber"/><text x="225" y="193" class="small" text-anchor="middle">Analog (Continuous Amp)</text>
+<line x1="225" y1="208" x2="225" y2="225" class="axis"/>
+<rect x="157" y="225" width="136" height="38" class="box-amber"/><text x="225" y="248" class="small" text-anchor="middle">Digital (Quantized)</text>
+<line x1="450" y1="79" x2="375" y2="115" class="axis"/>
+<rect x="307" y="115" width="136" height="30" class="box-teal"/><text x="375" y="135" class="label" font-weight="bold" text-anchor="middle">Periodicity</text>
+<line x1="375" y1="145" x2="375" y2="170" class="axis"/>
+<rect x="307" y="170" width="136" height="38" class="box-amber"/><text x="375" y="193" class="small" text-anchor="middle">Periodic: x(t+T)=x(t)</text>
+<line x1="375" y1="208" x2="375" y2="225" class="axis"/>
+<rect x="307" y="225" width="136" height="38" class="box-amber"/><text x="375" y="248" class="small" text-anchor="middle">Aperiodic (Non-periodic)</text>
+<line x1="450" y1="79" x2="525" y2="115" class="axis"/>
+<rect x="457" y="115" width="136" height="30" class="box-teal"/><text x="525" y="135" class="label" font-weight="bold" text-anchor="middle">Symmetry</text>
+<line x1="525" y1="145" x2="525" y2="170" class="axis"/>
+<rect x="457" y="170" width="136" height="38" class="box-amber"/><text x="525" y="193" class="small" text-anchor="middle">Even: x(-t)=x(t)</text>
+<line x1="525" y1="208" x2="525" y2="225" class="axis"/>
+<rect x="457" y="225" width="136" height="38" class="box-amber"/><text x="525" y="248" class="small" text-anchor="middle">Odd: x(-t)=-x(t)</text>
+<line x1="450" y1="79" x2="675" y2="115" class="axis"/>
+<rect x="607" y="115" width="136" height="30" class="box-teal"/><text x="675" y="135" class="label" font-weight="bold" text-anchor="middle">Energy / Power</text>
+<line x1="675" y1="145" x2="675" y2="170" class="axis"/>
+<rect x="607" y="170" width="136" height="38" class="box-amber"/><text x="675" y="193" class="small" text-anchor="middle">Energy: 0 &lt; E &lt; ∞, P=0</text>
+<line x1="675" y1="208" x2="675" y2="225" class="axis"/>
+<rect x="607" y="225" width="136" height="38" class="box-amber"/><text x="675" y="248" class="small" text-anchor="middle">Power: 0 &lt; P &lt; ∞, E=∞</text>
+<line x1="450" y1="79" x2="825" y2="115" class="axis"/>
+<rect x="757" y="115" width="136" height="30" class="box-teal"/><text x="825" y="135" class="label" font-weight="bold" text-anchor="middle">Predictability</text>
+<line x1="825" y1="145" x2="825" y2="170" class="axis"/>
+<rect x="757" y="170" width="136" height="38" class="box-amber"/><text x="825" y="193" class="small" text-anchor="middle">Deterministic (Formula)</text>
+<line x1="825" y1="208" x2="825" y2="225" class="axis"/>
+<rect x="757" y="225" width="136" height="38" class="box-amber"/><text x="825" y="248" class="small" text-anchor="middle">Random (Stochastic)</text>
+<text x="450" y="295" class="small" text-anchor="middle">Additional Classifications: Real vs Complex | Causal (x(t)=0, t&lt;0) vs Non-Causal | Finite-Duration vs Infinite-Duration</text>
+</svg>

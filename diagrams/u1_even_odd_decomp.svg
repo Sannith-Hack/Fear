@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+<rect width="900" height="365" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Even &amp; Odd Signals and Decomposition of 2025(Dec) Q1(a): x[n] = {-3, 1, 2↑, -4, 2}</text>
+<text x="220" y="55" class="subtitle" text-anchor="middle">(a) Even Signal: xₑ(-t) = xₑ(t)</text>
+<line x1="50" y1="145" x2="390" y2="145" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="165" x2="220" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="385" y="160" class="math" text-anchor="end">t</text>
+<text x="228" y="78" class="math">xₑ(t)</text>
+<text x="210" y="158" class="small">0</text>
+<polyline points="90,145 140,145 140,95 300,95 300,145 350,145" class="sig1"/>
+<text x="140" y="160" class="small" text-anchor="middle">-T</text><text x="300" y="160" class="small" text-anchor="middle">+T</text>
+<text x="670" y="55" class="subtitle" text-anchor="middle">(b) Odd Signal: xₒ(-t) = -xₒ(t), xₒ(0) = 0</text>
+<line x1="500" y1="118" x2="840" y2="118" class="axis" marker-end="url(#arrow)"/>
+<line x1="670" y1="165" x2="670" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="835" y="133" class="math" text-anchor="end">t</text>
+<text x="678" y="78" class="math">xₒ(t)</text>
+<text x="660" y="131" class="small">0</text>
+<polyline points="540,118 590,148 750,88 800,118" class="sig2"/>
+<text x="590" y="162" class="small" text-anchor="middle">-a</text><text x="750" y="132" class="small" text-anchor="middle">+a</text>
+<text x="155" y="198" class="subtitle" text-anchor="middle">Original x[n]</text>
+<line x1="35" y1="285" x2="275" y2="285" class="axis" marker-end="url(#arrow)"/>
+<line x1="155" y1="345" x2="155" y2="210" class="axis" marker-end="url(#arrow)"/>
+<text x="270" y="300" class="math" text-anchor="end">n</text>
+<text x="163" y="220" class="math"></text>
+<text x="145" y="298" class="small">0</text>
+<line x1="75.0" y1="285.0" x2="75.0" y2="327.0" stroke="#0f172a" stroke-width="1.8"/><circle cx="75.0" cy="327.0" r="3.2" fill="#0f172a"/>
+<text x="75" y="300" class="small" text-anchor="middle">-2</text>
+<text x="75" y="340.0" class="small" text-anchor="middle">-3</text>
+<line x1="115.0" y1="285.0" x2="115.0" y2="271.0" stroke="#0f172a" stroke-width="1.8"/><circle cx="115.0" cy="271.0" r="3.2" fill="#0f172a"/>
+<text x="115" y="300" class="small" text-anchor="middle">-1</text>
+<text x="115" y="264.0" class="small" text-anchor="middle">1</text>
+<line x1="155.0" y1="285.0" x2="155.0" y2="257.0" stroke="#0f172a" stroke-width="1.8"/><circle cx="155.0" cy="257.0" r="3.2" fill="#0f172a"/>
+<text x="155" y="300" class="small" text-anchor="middle">0</text>
+<text x="155" y="250.0" class="small" text-anchor="middle">2</text>
+<line x1="195.0" y1="285.0" x2="195.0" y2="341.0" stroke="#0f172a" stroke-width="1.8"/><circle cx="195.0" cy="341.0" r="3.2" fill="#0f172a"/>
+<text x="195" y="300" class="small" text-anchor="middle">1</text>
+<text x="195" y="354.0" class="small" text-anchor="middle">-4</text>
+<line x1="235.0" y1="285.0" x2="235.0" y2="257.0" stroke="#0f172a" stroke-width="1.8"/><circle cx="235.0" cy="257.0" r="3.2" fill="#0f172a"/>
+<text x="235" y="300" class="small" text-anchor="middle">2</text>
+<text x="235" y="250.0" class="small" text-anchor="middle">2</text>
+<text x="455" y="198" class="subtitle" text-anchor="middle">Even Part xₑ[n] = ½(x[n]+x[-n])</text>
+<line x1="335" y1="285" x2="575" y2="285" class="axis" marker-end="url(#arrow)"/>
+<line x1="455" y1="345" x2="455" y2="210" class="axis" marker-end="url(#arrow)"/>
+<text x="570" y="300" class="math" text-anchor="end">n</text>
+<text x="463" y="220" class="math"></text>
+<text x="445" y="298" class="small">0</text>
+<line x1="375.0" y1="285.0" x2="375.0" y2="292.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="375.0" cy="292.0" r="3.2" fill="#1d4ed8"/>
+<text x="375" y="300" class="small" text-anchor="middle">-2</text>
+<text x="375" y="305.0" class="small" text-anchor="middle">-0.5</text>
+<line x1="415.0" y1="285.0" x2="415.0" y2="306.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="415.0" cy="306.0" r="3.2" fill="#1d4ed8"/>
+<text x="415" y="300" class="small" text-anchor="middle">-1</text>
+<text x="415" y="319.0" class="small" text-anchor="middle">-1.5</text>
+<line x1="455.0" y1="285.0" x2="455.0" y2="257.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="455.0" cy="257.0" r="3.2" fill="#1d4ed8"/>
+<text x="455" y="300" class="small" text-anchor="middle">0</text>
+<text x="455" y="250.0" class="small" text-anchor="middle">2</text>
+<line x1="495.0" y1="285.0" x2="495.0" y2="306.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="495.0" cy="306.0" r="3.2" fill="#1d4ed8"/>
+<text x="495" y="300" class="small" text-anchor="middle">1</text>
+<text x="495" y="319.0" class="small" text-anchor="middle">-1.5</text>
+<line x1="535.0" y1="285.0" x2="535.0" y2="292.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="535.0" cy="292.0" r="3.2" fill="#1d4ed8"/>
+<text x="535" y="300" class="small" text-anchor="middle">2</text>
+<text x="535" y="305.0" class="small" text-anchor="middle">-0.5</text>
+<text x="755" y="198" class="subtitle" text-anchor="middle">Odd Part xₒ[n] = ½(x[n]-x[-n])</text>
+<line x1="635" y1="285" x2="875" y2="285" class="axis" marker-end="url(#arrow)"/>
+<line x1="755" y1="345" x2="755" y2="210" class="axis" marker-end="url(#arrow)"/>
+<text x="870" y="300" class="math" text-anchor="end">n</text>
+<text x="763" y="220" class="math"></text>
+<text x="745" y="298" class="small">0</text>
+<line x1="675.0" y1="285.0" x2="675.0" y2="320.0" stroke="#dc2626" stroke-width="1.8"/><circle cx="675.0" cy="320.0" r="3.2" fill="#dc2626"/>
+<text x="675" y="300" class="small" text-anchor="middle">-2</text>
+<text x="675" y="333.0" class="small" text-anchor="middle">-2.5</text>
+<line x1="715.0" y1="285.0" x2="715.0" y2="250.0" stroke="#dc2626" stroke-width="1.8"/><circle cx="715.0" cy="250.0" r="3.2" fill="#dc2626"/>
+<text x="715" y="300" class="small" text-anchor="middle">-1</text>
+<text x="715" y="243.0" class="small" text-anchor="middle">2.5</text>
+<line x1="755.0" y1="285.0" x2="755.0" y2="285.0" stroke="#dc2626" stroke-width="1.8"/><circle cx="755.0" cy="285.0" r="3.2" fill="#dc2626"/>
+<text x="755" y="300" class="small" text-anchor="middle">0</text>
+<text x="755" y="278.0" class="small" text-anchor="middle">0</text>
+<line x1="795.0" y1="285.0" x2="795.0" y2="320.0" stroke="#dc2626" stroke-width="1.8"/><circle cx="795.0" cy="320.0" r="3.2" fill="#dc2626"/>
+<text x="795" y="300" class="small" text-anchor="middle">1</text>
+<text x="795" y="333.0" class="small" text-anchor="middle">-2.5</text>
+<line x1="835.0" y1="285.0" x2="835.0" y2="250.0" stroke="#dc2626" stroke-width="1.8"/><circle cx="835.0" cy="250.0" r="3.2" fill="#dc2626"/>
+<text x="835" y="300" class="small" text-anchor="middle">2</text>
+<text x="835" y="243.0" class="small" text-anchor="middle">2.5</text>
+</svg>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="355" viewBox="0 0 900 355">
+<rect width="900" height="355" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Signal Operations: Amplitude Scaling, Time Shifting, Scaling &amp; Reversal</text>
+<text x="150" y="55" class="subtitle" text-anchor="middle">(a) Original x(t)</text>
+<line x1="30" y1="150" x2="270" y2="150" class="axis" marker-end="url(#arrow)"/>
+<line x1="130" y1="175" x2="130" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="265" y="165" class="math" text-anchor="end">t</text>
+<text x="138" y="78" class="math">x(t)</text>
+<text x="120" y="163" class="small">0</text>
+<polyline points="130.0,150.0 165.0,105.0 200.0,105.0 200.0,150.0" class="sig1"/>
+<text x="165" y="164" class="small">1</text><text x="200" y="164" class="small">2</text><text x="120" y="108" class="small">1</text>
+<text x="450" y="55" class="subtitle" text-anchor="middle">(b) Amplitude Scaling: 2x(t)</text>
+<line x1="330" y1="150" x2="570" y2="150" class="axis" marker-end="url(#arrow)"/>
+<line x1="430" y1="175" x2="430" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="565" y="165" class="math" text-anchor="end">t</text>
+<text x="438" y="78" class="math">2x(t)</text>
+<text x="420" y="163" class="small">0</text>
+<polyline points="430.0,150.0 465.0,86.0 500.0,86.0 500.0,150.0" class="sig3"/>
+<text x="465" y="164" class="small">1</text><text x="500" y="164" class="small">2</text><text x="420" y="88" class="small">2</text>
+<text x="750" y="55" class="subtitle" text-anchor="middle">(c) Time Delay: x(t - 1)</text>
+<line x1="630" y1="150" x2="870" y2="150" class="axis" marker-end="url(#arrow)"/>
+<line x1="710" y1="175" x2="710" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="865" y="165" class="math" text-anchor="end">t</text>
+<text x="718" y="78" class="math">x(t-1)</text>
+<text x="700" y="163" class="small">0</text>
+<polyline points="745.0,150.0 780.0,105.0 815.0,105.0 815.0,150.0" class="sig2"/>
+<text x="745" y="164" class="small">1</text><text x="780" y="164" class="small">2</text><text x="815" y="164" class="small">3</text>
+<text x="150" y="210" class="subtitle" text-anchor="middle">(d) Compression: x(2t)</text>
+<line x1="30" y1="310" x2="270" y2="310" class="axis" marker-end="url(#arrow)"/>
+<line x1="130" y1="335" x2="130" y2="222" class="axis" marker-end="url(#arrow)"/>
+<text x="265" y="325" class="math" text-anchor="end">t</text>
+<text x="138" y="232" class="math">x(2t)</text>
+<text x="120" y="323" class="small">0</text>
+<polyline points="130.0,310.0 147.5,265.0 165.0,265.0 165.0,310.0" class="sig4"/>
+<text x="147" y="324" class="small">0.5</text><text x="168" y="324" class="small">1</text>
+<text x="450" y="210" class="subtitle" text-anchor="middle">(e) Time Reversal: x(-t)</text>
+<line x1="330" y1="310" x2="570" y2="310" class="axis" marker-end="url(#arrow)"/>
+<line x1="470" y1="335" x2="470" y2="222" class="axis" marker-end="url(#arrow)"/>
+<text x="565" y="325" class="math" text-anchor="end">t</text>
+<text x="478" y="232" class="math">x(-t)</text>
+<text x="460" y="323" class="small">0</text>
+<polyline points="470.0,310.0 435.0,265.0 400.0,265.0 400.0,310.0" class="sig2"/>
+<text x="435" y="324" class="small">-1</text><text x="400" y="324" class="small">-2</text>
+<text x="750" y="210" class="subtitle" text-anchor="middle">(f) Combined: x(-3t - 4) [Sessional Q2.1(iii)]</text>
+<line x1="630" y1="310" x2="870" y2="310" class="axis" marker-end="url(#arrow)"/>
+<line x1="810" y1="335" x2="810" y2="222" class="axis" marker-end="url(#arrow)"/>
+<text x="865" y="325" class="math" text-anchor="end">t</text>
+<text x="818" y="232" class="math">y(t)</text>
+<text x="800" y="323" class="small">0</text>
+<polyline points="763.3,310.0 751.7,265.0 740.0,265.0 740.0,310.0" class="sig1"/>
+<text x="740" y="324" class="small">-2</text><text x="765" y="324" class="small">-4/3</text>
+</svg>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+<rect width="900" height="365" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Continuous-Time, Discrete-Time, Periodic and Aperiodic Signals</text>
+<text x="220" y="55" class="subtitle" text-anchor="middle">(a) Continuous-Time Signal x(t)</text>
+<line x1="40" y1="125" x2="400" y2="125" class="axis" marker-end="url(#arrow)"/>
+<line x1="100" y1="175" x2="100" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="395" y="140" class="math" text-anchor="end">t</text>
+<text x="108" y="78" class="math">x(t)</text>
+<text x="90" y="138" class="small">0</text>
+<polyline points="71.5,143.6 73.4,142.6 75.3,141.4 77.2,140.1 79.1,138.6 81.0,136.8 82.9,135.0 84.8,133.0 86.7,130.8 88.6,128.6 90.5,126.3 92.4,123.8 94.3,121.4 96.2,118.9 98.1,116.3 100.0,113.8 101.9,111.3 103.8,108.8 105.7,106.4 107.6,104.1 109.5,101.9 111.4,99.8 113.3,97.9 115.2,96.1 117.1,94.4 119.0,93.0 120.9,91.7 122.8,90.7 124.7,89.9 126.6,89.3 128.5,88.9 130.4,88.8 132.3,88.9 134.2,89.3 136.1,89.9 138.0,90.8 139.9,91.9 141.8,93.2 143.7,94.7 145.6,96.4 147.5,98.4 149.4,100.5 151.3,102.8 153.2,105.3 155.1,107.9 157.0,110.6 158.9,113.4 160.8,116.3 162.7,119.3 164.6,122.3 166.5,125.3 168.4,128.3 170.3,131.3 172.2,134.2 174.1,137.1 176.0,139.9 177.9,142.6 179.8,145.2 181.7,147.6 183.6,149.9 185.5,152.0 187.4,153.9 189.3,155.6 191.2,157.1 193.1,158.4 195.0,159.4 196.9,160.2 198.8,160.8 200.7,161.1 202.6,161.2 204.5,161.0 206.4,160.6 208.3,160.0 210.2,159.1 212.1,158.0 214.0,156.8 215.9,155.3 217.8,153.6 219.7,151.8 221.6,149.8 223.5,147.7 225.4,145.5 227.3,143.1 229.2,140.7 231.1,138.2 233.0,135.7 234.9,133.2 236.8,130.7 238.7,128.2 240.6,125.7" class="sig1"/>
+<text x="240" y="188" class="small" text-anchor="middle">Defined for all real t ∈ (-∞, ∞)</text>
+<text x="670" y="55" class="subtitle" text-anchor="middle">(b) Discrete-Time Signal x[n]</text>
+<line x1="480" y1="125" x2="860" y2="125" class="axis" marker-end="url(#arrow)"/>
+<line x1="620" y1="175" x2="620" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="140" class="math" text-anchor="end">n</text>
+<text x="628" y="78" class="math">x[n]</text>
+<text x="610" y="138" class="small">0</text>
+<line x1="508.0" y1="125.0" x2="508.0" y2="147.1" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="508.0" cy="147.1" r="3.2" fill="#1d4ed8"/>
+<text x="508" y="139" class="small" text-anchor="middle">-4</text>
+<line x1="536.0" y1="125.0" x2="536.0" y2="131.8" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="536.0" cy="131.8" r="3.2" fill="#1d4ed8"/>
+<text x="536" y="139" class="small" text-anchor="middle">-3</text>
+<line x1="564.0" y1="125.0" x2="564.0" y2="114.1" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="564.0" cy="114.1" r="3.2" fill="#1d4ed8"/>
+<text x="564" y="139" class="small" text-anchor="middle">-2</text>
+<line x1="592.0" y1="125.0" x2="592.0" y2="100.2" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="592.0" cy="100.2" r="3.2" fill="#1d4ed8"/>
+<text x="592" y="139" class="small" text-anchor="middle">-1</text>
+<line x1="620.0" y1="125.0" x2="620.0" y2="95.0" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="620.0" cy="95.0" r="3.2" fill="#1d4ed8"/>
+<text x="620" y="139" class="small" text-anchor="middle">0</text>
+<line x1="648.0" y1="125.0" x2="648.0" y2="100.2" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="648.0" cy="100.2" r="3.2" fill="#1d4ed8"/>
+<text x="648" y="139" class="small" text-anchor="middle">1</text>
+<line x1="676.0" y1="125.0" x2="676.0" y2="114.1" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="676.0" cy="114.1" r="3.2" fill="#1d4ed8"/>
+<text x="676" y="139" class="small" text-anchor="middle">2</text>
+<line x1="704.0" y1="125.0" x2="704.0" y2="131.8" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="704.0" cy="131.8" r="3.2" fill="#1d4ed8"/>
+<text x="704" y="139" class="small" text-anchor="middle">3</text>
+<line x1="732.0" y1="125.0" x2="732.0" y2="147.1" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="732.0" cy="147.1" r="3.2" fill="#1d4ed8"/>
+<text x="732" y="139" class="small" text-anchor="middle">4</text>
+<line x1="760.0" y1="125.0" x2="760.0" y2="154.7" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="760.0" cy="154.7" r="3.2" fill="#1d4ed8"/>
+<text x="760" y="139" class="small" text-anchor="middle">5</text>
+<line x1="788.0" y1="125.0" x2="788.0" y2="151.9" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="788.0" cy="151.9" r="3.2" fill="#1d4ed8"/>
+<text x="788" y="139" class="small" text-anchor="middle">6</text>
+<line x1="816.0" y1="125.0" x2="816.0" y2="139.7" stroke="#1d4ed8" stroke-width="1.8"/><circle cx="816.0" cy="139.7" r="3.2" fill="#1d4ed8"/>
+<text x="816" y="139" class="small" text-anchor="middle">7</text>
+<text x="670" y="188" class="small" text-anchor="middle">Defined only at integer instants n ∈ ℤ</text>
+<text x="220" y="220" class="subtitle" text-anchor="middle">(c) Periodic Signal: x(t + T₀) = x(t)</text>
+<line x1="40" y1="295" x2="400" y2="295" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="345" x2="220" y2="232" class="axis" marker-end="url(#arrow)"/>
+<text x="395" y="310" class="math" text-anchor="end">t</text>
+<text x="228" y="242" class="math">x(t)</text>
+<text x="210" y="308" class="small">0</text>
+<polyline points="140.2,261.7 142.1,260.4 144.0,260.0 145.9,260.4 147.8,261.7 149.7,263.8 151.6,266.7 153.5,270.3 155.4,274.4 157.3,279.1 159.2,284.2 161.1,289.5 163.0,295.0 164.9,300.5 166.8,305.8 168.7,310.9 170.6,315.6 172.5,319.7 174.4,323.3 176.3,326.2 178.2,328.3 180.1,329.6 182.0,330.0 183.9,329.6 185.8,328.3 187.7,326.2 189.6,323.3 191.5,319.7 193.4,315.6 195.3,310.9 197.2,305.8 199.1,300.5 201.0,295.0 202.9,289.5 204.8,284.2 206.7,279.1 208.6,274.4 210.5,270.3 212.4,266.7 214.3,263.8 216.2,261.7 218.1,260.4 220.0,260.0 221.9,260.4 223.8,261.7 225.7,263.8 227.6,266.7 229.5,270.3 231.4,274.4 233.3,279.1 235.2,284.2 237.1,289.5 239.0,295.0 240.9,300.5 242.8,305.8 244.7,310.9 246.6,315.6 248.5,319.7 250.4,323.3 252.3,326.2 254.2,328.3 256.1,329.6 258.0,330.0 259.9,329.6 261.8,328.3 263.7,326.2 265.6,323.3 267.5,319.7 269.4,315.6 271.3,310.9 273.2,305.8 275.1,300.5 277.0,295.0 278.9,289.5 280.8,284.2 282.7,279.1 284.6,274.4 286.5,270.3 288.4,266.7 290.3,263.8 292.2,261.7 294.1,260.4 296.0,260.0 297.9,260.4 299.8,261.7" class="sig3"/>
+<line x1="220" y1="252" x2="296" y2="252" stroke="#b45309" stroke-width="1.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="258" y="246" class="small" text-anchor="middle">T₀ = 2</text>
+<text x="670" y="220" class="subtitle" text-anchor="middle">(d) Aperiodic Signal: x(t) = e⁻ᵗ u(t)</text>
+<line x1="480" y1="320" x2="860" y2="320" class="axis" marker-end="url(#arrow)"/>
+<line x1="580" y1="345" x2="580" y2="232" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="335" class="math" text-anchor="end">t</text>
+<text x="588" y="242" class="math">x(t)</text>
+<text x="570" y="333" class="small">0</text>
+<line x1="500" y1="320" x2="580" y2="320" class="sig2"/>
+<line x1="580" y1="320" x2="580" y2="255" class="sig2"/>
+<polyline points="580.0,255.0 583.8,257.9 587.5,260.6 591.2,263.2 595.0,265.7 598.8,268.1 602.5,270.4 606.2,272.6 610.0,274.7 613.8,276.6 617.5,278.6 621.2,280.4 625.0,282.1 628.8,283.8 632.5,285.4 636.2,286.9 640.0,288.4 643.8,289.8 647.5,291.1 651.2,292.4 655.0,293.6 658.8,294.7 662.5,295.8 666.2,296.9 670.0,297.9 673.8,298.9 677.5,299.8 681.2,300.7 685.0,301.6 688.8,302.4 692.5,303.1 696.2,303.9 700.0,304.6 703.8,305.3 707.5,305.9 711.2,306.5 715.0,307.1 718.8,307.7 722.5,308.2 726.2,308.8 730.0,309.3 733.8,309.7 737.5,310.2 741.2,310.6 745.0,311.0 748.8,311.4 752.5,311.8 756.2,312.2 760.0,312.5 763.8,312.8 767.5,313.1 771.2,313.5 775.0,313.7 778.8,314.0 782.5,314.3 786.2,314.5 790.0,314.8 793.8,315.0 797.5,315.2 801.2,315.4 805.0,315.6 808.8,315.8 812.5,316.0 816.2,316.2 820.0,316.4" class="sig2"/>
+<text x="572" y="255" class="small" text-anchor="end">1</text>
+<text x="720" y="280" class="small">Does not repeat for any T &gt; 0</text>
+</svg>

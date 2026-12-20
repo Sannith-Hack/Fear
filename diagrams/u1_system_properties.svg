@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="900" height="330" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">System Classification &amp; Linearity / Time-Invariance Block Tests</text>
+<text x="225" y="55" class="subtitle" text-anchor="middle">(a) Linearity Test: T{a₁x₁ + a₂x₂} ?= a₁T{x₁} + a₂T{x₂}</text>
+<rect x="40" y="70" width="370" height="115" class="box"/>
+<text x="60" y="92" class="label" font-weight="bold">Path 1 (Combine then Transform):</text>
+<text x="60" y="110" class="small">a₁x₁(t)+a₂x₂(t) ──► [ System T ] ──► y(t)</text>
+<text x="60" y="138" class="label" font-weight="bold">Path 2 (Transform then Combine):</text>
+<text x="60" y="156" class="small">a₁T{x₁(t)} + a₂T{x₂(t)} = y'(t). Linear iff y(t) ≡ y'(t)</text>
+<text x="60" y="175" class="small" fill="#dc2626">Example: y(t)=tx(t-1)+5 is NONLINEAR (offset +5)</text>
+<text x="675" y="55" class="subtitle" text-anchor="middle">(b) Time-Invariance Test: T{x(t-t₀)} ?= y(t-t₀)</text>
+<rect x="490" y="70" width="370" height="115" class="box-teal"/>
+<text x="510" y="92" class="label" font-weight="bold">1. Shift input first:</text>
+<text x="510" y="110" class="small">x(t) ─► [Delay t₀] ─► [System T] ─► y₁(t) = T{x(t-t₀)}</text>
+<text x="510" y="138" class="label" font-weight="bold">2. Shift output second:</text>
+<text x="510" y="156" class="small">x(t) ─► [System T] ─► [Delay t₀] ─► y(t-t₀)</text>
+<text x="510" y="175" class="small" fill="#dc2626">Example: y(t)=tx(t-1)+5 is TIME-VARYING (explicit t)</text>
+<rect x="35" y="205" width="260" height="105" class="box-amber"/>
+<text x="165" y="227" class="subtitle" text-anchor="middle">Memoryless vs Dynamic</text>
+<text x="47" y="250" class="small">Memoryless: y(t₀) depends ONLY on x(t₀)</text>
+<text x="47" y="272" class="small" fill="#0f766e">Ex: y(t)=3x(t) [Memoryless]</text>
+<text x="47" y="294" class="small" fill="#dc2626">Ex: y(t)=x(t-3)+∫x(τ)dτ [Dynamic]</text>
+<rect x="320" y="205" width="260" height="105" class="box-amber"/>
+<text x="450" y="227" class="subtitle" text-anchor="middle">Causal vs Non-Causal</text>
+<text x="332" y="250" class="small">Causal: y(t₀) depends only on t ≤ t₀</text>
+<text x="332" y="272" class="small" fill="#0f766e">Ex: y(t)=x(t)+x(t-3) [Causal]</text>
+<text x="332" y="294" class="small" fill="#dc2626">Ex: y(t)=x(t+2) [Non-Causal]</text>
+<rect x="605" y="205" width="260" height="105" class="box-amber"/>
+<text x="735" y="227" class="subtitle" text-anchor="middle">BIBO Stable vs Unstable</text>
+<text x="617" y="250" class="small">|x(t)| ≤ Bₓ &lt; ∞ ⇒ |y(t)| ≤ Bᵧ &lt; ∞</text>
+<text x="617" y="272" class="small" fill="#0f766e">Ex: y(t)=x(t-1) [Stable]</text>
+<text x="617" y="294" class="small" fill="#dc2626">Ex: y(t)=∫₀ᵗ x(τ)dτ [Unstable]</text>
+</svg>

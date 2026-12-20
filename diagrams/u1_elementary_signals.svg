@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+<rect width="900" height="365" fill="#ffffff"/>
+
+  <style>
+    .title { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #1e3a8a; }
+    .label { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px; fill: #1e293b; }
+    .small { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 10px; fill: #475569; }
+    .math { font-family: 'DejaVu Serif', Georgia, serif; font-style: italic; font-size: 12px; fill: #0f172a; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .sig1 { stroke: #1d4ed8; stroke-width: 2.2; fill: none; }
+    .sig2 { stroke: #dc2626; stroke-width: 2.0; fill: none; }
+    .sig3 { stroke: #0f766e; stroke-width: 2.0; fill: none; }
+    .sig4 { stroke: #b45309; stroke-width: 2.0; fill: none; }
+    .dashed { stroke-dasharray: 5,4; }
+    .box { fill: #f8fafc; stroke: #1e3a8a; stroke-width: 1.6; rx: 6; }
+    .box-teal { fill: #f0fdfa; stroke: #0f766e; stroke-width: 1.6; rx: 6; }
+    .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 1.6; rx: 6; }
+    .roc { fill: rgba(59, 130, 246, 0.18); stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4,3; }
+    .roc-red { fill: rgba(220, 38, 38, 0.15); stroke: #dc2626; stroke-width: 1.2; stroke-dasharray: 4,3; }
+  </style>
+
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+<text x="450" y="26" class="title" text-anchor="middle">Elementary Signals: Impulse, Step, Ramp, Exponential &amp; Sinusoid</text>
+<text x="150" y="55" class="subtitle" text-anchor="middle">(a) Unit Impulse δ(t)</text>
+<line x1="30" y1="155" x2="270" y2="155" class="axis" marker-end="url(#arrow)"/>
+<line x1="150" y1="175" x2="150" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="265" y="170" class="math" text-anchor="end">t</text>
+<text x="158" y="78" class="math">δ(t)</text>
+<text x="140" y="168" class="small">0</text>
+<line x1="150" y1="155" x2="150" y2="85" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+<text x="160" y="95" class="small">(Area = 1)</text>
+<text x="450" y="55" class="subtitle" text-anchor="middle">(b) Unit Step u(t)</text>
+<line x1="330" y1="155" x2="570" y2="155" class="axis" marker-end="url(#arrow)"/>
+<line x1="450" y1="175" x2="450" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="565" y="170" class="math" text-anchor="end">t</text>
+<text x="458" y="78" class="math">u(t)</text>
+<text x="440" y="168" class="small">0</text>
+<polyline points="350,155 450,155 450,100 555,100" class="sig1"/>
+<text x="442" y="102" class="small" text-anchor="end">1</text>
+<text x="750" y="55" class="subtitle" text-anchor="middle">(c) Unit Ramp r(t) = t u(t)</text>
+<line x1="630" y1="155" x2="870" y2="155" class="axis" marker-end="url(#arrow)"/>
+<line x1="750" y1="175" x2="750" y2="68" class="axis" marker-end="url(#arrow)"/>
+<text x="865" y="170" class="math" text-anchor="end">t</text>
+<text x="758" y="78" class="math">r(t)</text>
+<text x="740" y="168" class="small">0</text>
+<polyline points="650,155 750,155 845,85" class="sig3"/>
+<text x="820" y="120" class="small">Slope = 1</text>
+<text x="230" y="210" class="subtitle" text-anchor="middle">(d) Real Exponentials: eᵃᵗ (a&lt;0 decay, a&gt;0 growth)</text>
+<line x1="40" y1="325" x2="420" y2="325" class="axis" marker-end="url(#arrow)"/>
+<line x1="220" y1="345" x2="220" y2="222" class="axis" marker-end="url(#arrow)"/>
+<text x="415" y="340" class="math" text-anchor="end">t</text>
+<text x="228" y="232" class="math">x(t)</text>
+<text x="210" y="338" class="small">0</text>
+<polyline points="188.5,282.3 190.2,283.5 192.0,284.6 193.8,285.7 195.5,286.8 197.2,287.8 199.0,288.8 200.8,289.8 202.5,290.8 204.2,291.7 206.0,292.6 207.8,293.5 209.5,294.3 211.2,295.2 213.0,296.0 214.8,296.8 216.5,297.5 218.2,298.3 220.0,299.0 221.8,299.7 223.5,300.4 225.2,301.1 227.0,301.7 228.8,302.3 230.5,303.0 232.2,303.6 234.0,304.1 235.8,304.7 237.5,305.3 239.2,305.8 241.0,306.3 242.8,306.8 244.5,307.3 246.2,307.8 248.0,308.3 249.8,308.7 251.5,309.2 253.2,309.6 255.0,310.0 256.8,310.4 258.5,310.8 260.2,311.2 262.0,311.6 263.8,311.9 265.5,312.3 267.2,312.6 269.0,313.0 270.8,313.3 272.5,313.6 274.2,313.9 276.0,314.2 277.8,314.5 279.5,314.8 281.2,315.1 283.0,315.3 284.8,315.6 286.5,315.9 288.2,316.1 290.0,316.3 291.8,316.6 293.5,316.8 295.2,317.0 297.0,317.2" class="sig1"/>
+<polyline points="158.8,315.9 160.5,315.6 162.2,315.3 164.0,315.0 165.8,314.7 167.5,314.4 169.2,314.1 171.0,313.8 172.8,313.4 174.5,313.1 176.2,312.7 178.0,312.3 179.8,312.0 181.5,311.6 183.2,311.2 185.0,310.7 186.8,310.3 188.5,309.8 190.2,309.4 192.0,308.9 193.8,308.4 195.5,307.9 197.2,307.4 199.0,306.9 200.8,306.3 202.5,305.7 204.2,305.2 206.0,304.5 207.8,303.9 209.5,303.3 211.2,302.6 213.0,301.9 214.8,301.2 216.5,300.5 218.2,299.8 220.0,299.0 221.8,298.2 223.5,297.4 225.2,296.6 227.0,295.7 228.8,294.8 230.5,293.9 232.2,292.9 234.0,291.9 235.8,290.9 237.5,289.9 239.2,288.8 241.0,287.7 242.8,286.6 244.5,285.4 246.2,284.2 248.0,283.0 249.8,281.7 251.5,280.4 253.2,279.0 255.0,277.6 256.8,276.2" class="sig2 dashed"/>
+<text x="310" y="280" class="small" fill="#1d4ed8">e⁻ᵃᵗ (decay)</text>
+<text x="265" y="245" class="small" fill="#dc2626">e⁺ᵃᵗ (growth)</text>
+<text x="670" y="210" class="subtitle" text-anchor="middle">(e) Sinusoidal Signal: A cos(ω₀t + φ)</text>
+<line x1="480" y1="285" x2="860" y2="285" class="axis" marker-end="url(#arrow)"/>
+<line x1="640" y1="345" x2="640" y2="222" class="axis" marker-end="url(#arrow)"/>
+<text x="855" y="300" class="math" text-anchor="end">t</text>
+<text x="648" y="232" class="math">x(t)</text>
+<text x="630" y="298" class="small">0</text>
+<polyline points="570.0,315.5 571.8,318.5 573.5,321.1 575.2,323.2 577.0,324.9 578.8,326.1 580.5,326.8 582.2,327.0 584.0,326.7 585.8,325.9 587.5,324.6 589.2,322.8 591.0,320.5 592.8,317.9 594.5,314.8 596.2,311.4 598.0,307.6 599.8,303.6 601.5,299.4 603.2,295.0 605.0,290.4 606.8,285.8 608.5,281.2 610.2,276.6 612.0,272.2 613.8,267.8 615.5,263.7 617.2,259.9 619.0,256.3 620.8,253.1 622.5,250.3 624.2,247.9 626.0,246.0 627.8,244.5 629.5,243.5 631.2,243.1 633.0,243.1 634.8,243.6 636.5,244.6 638.2,246.2 640.0,248.1 641.8,250.6 643.5,253.4 645.2,256.7 647.0,260.2 648.8,264.1 650.5,268.2 652.2,272.6 654.0,277.0 655.8,281.6 657.5,286.2 659.2,290.8 661.0,295.4 662.8,299.8 664.5,304.0 666.2,308.0 668.0,311.7 669.8,315.1 671.5,318.1 673.2,320.8 675.0,323.0 676.8,324.7 678.5,326.0 680.2,326.7 682.0,327.0 683.8,326.8 685.5,326.0 687.2,324.8 689.0,323.0 690.8,320.8 692.5,318.2 694.2,315.2 696.0,311.8 697.8,308.1 699.5,304.1 701.2,299.9 703.0,295.5 704.8,291.0 706.5,286.4 708.2,281.7 710.0,277.2 711.8,272.7 713.5,268.4 715.2,264.2 717.0,260.3 718.8,256.8 720.5,253.5 722.2,250.7 724.0,248.2 725.8,246.2" class="sig3"/>
+<text x="646" y="242" class="small">A</text><text x="646" y="335" class="small">-A</text>
+</svg>
